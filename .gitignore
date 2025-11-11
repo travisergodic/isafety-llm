@@ -1,2 +1,3 @@
 verl/wandb/*
 *.log
+*.pyc
